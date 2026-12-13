@@ -1,7 +1,7 @@
 <h1 align="center">waynian</h1>
 
 <p align="center">
-  <b>前端开发工程师</b> · 9 年经验 · 近一年在做 AI 应用
+  <b>前端开发工程师->ai</b> · 近一年在做 AI 应用
 </p>
 
 <p align="center">
